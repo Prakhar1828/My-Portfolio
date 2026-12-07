@@ -1,0 +1,328 @@
+<html>
+    <head>
+        <title>Prakhar Portfolio</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+     @media(max-width: 600px) {
+        body {
+            background-color: rgb(241, 45, 70);
+        }
+    }
+    @media(min-width: 601px) and (max-width: 785px) {
+        body {
+            background-color: rgb(231, 45, 146);
+        }
+    }
+    @media(min-width: 786px) and (max-width: 1023px) {
+        body {
+            background-color: rgb(231, 45, 70);
+        }
+    }
+    @media(min-width: 1024px) {
+        body {
+            background-color: rgb(231, 45, 70);
+        }
+    } 
+    header {
+            display:flex;
+            justify-content: space-between;
+            font-size: 30px;
+            font-weight: bold;
+            padding:60px 10%;
+            background-color: rgb(6, 1, 26);
+    
+        }
+            h3 {
+                color: rgb(255, 255, 255);
+                font-size: 25px;
+                text-align: center-left;
+            }
+            h1 {
+                color: rgb(255, 255, 255);
+                font-size: 40px;
+                text-align:center-left;
+            }
+            nav a {
+                color: rgb(255, 255, 255);
+                text-decoration: none;
+                margin-left: 10px;
+                font-size: 20px;
+                font-weight: bold;
+            }
+            nav a:hover {
+                color: rgb(231, 8, 8);
+            }
+            #logo {
+                font-size: 30px;
+                font-weight: bold;
+                color: rgb(255, 255, 255);
+            }
+            img {
+                height: 300px;
+                width: 300px;
+                image-rendering: right;
+                border-radius: 50%;
+                box-shadow: 5px 5px 5px 5px rgb(11, 80, 228);
+                transition: all 0.3s ease;
+                object-fit: cover;
+            }
+            img:hover {
+                transform: scale(1.1);
+                box-shadow: 10px 10px 10px 10px rgb(11, 80, 228);
+            }
+        #card-container {
+                display: flex;
+                justify-content: space-around;
+            }
+        #hero-content {
+               flex: 1;
+  }
+        .card {
+                background-color: rgb(7, 240, 37);
+                color: rgb(8, 8, 8);
+                padding: 20px;
+                border-radius: 10px;
+                border: 1px solid rgb(10, 2, 43);
+            }
+        #skills-container {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+            }
+        .skill {
+                background-color: rgb(7, 240, 37);
+                color: rgb(12, 12, 12);
+                padding: 15px;
+                font-size: 18px;
+                font-weight: bold;
+                border-radius: 5px;
+                margin: 10px;
+                border: 1px solid rgb(10, 2, 43);
+            }
+            .contact-info {
+                font-size: 18px;
+                margin-top: 10px;
+                background-color: rgb(7, 240, 37);
+                border : 1px solid rgb(10, 2, 43);
+            }
+            .project {
+                background-color: rgb(7, 240, 37);
+                color: rgb(8, 8, 8);
+                padding: 20px;
+                border-radius: 10px;
+                border: 1px solid rgb(10, 2, 43);
+                margin-bottom: 20px;
+            }
+        #projects-container {
+                display: flex;
+                gap: 20px;
+            }   
+        .project-image {
+            width: 280px;
+            height: 180px;
+            border-radius: 5px;
+            margin-top: 10px;
+            }
+           
+        #home{
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 40px;
+                padding: 60px 10%;
+            }
+        #about {
+                padding: 60px 10%;
+                text-align: center;
+                color: rgb(234, 233, 238);
+            }
+        #education{
+            text-align: center;
+            padding: 60px 10%;
+            
+            }
+        #skills {
+                text-align: center;
+                padding: 60px 10%;
+            }
+        #contact {
+                text-align: center;
+                padding: 60px 10%;
+            }
+        #projects {
+                text-align: center;
+                padding: 60px 10%;
+
+            }
+        </style>
+    </head>
+    <body>
+         <header>
+            <div id="logo">My Portfolio</div>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            
+        </header>
+        <section id="home" >
+         <div id ="hero-content">
+            <h3>Hello, I'am</h3>
+            <h1>Prakhar Singh</h1>
+            <h3> Web Developer</h3>
+            <p style="font-size: 20px; line-height: 1.5;">
+             I am a passionate student and aspiring web developer. I am always eager to learn new technologies and improve my skills. I love creating modern, creative and responsive websites.. I enjoy learning new technologies and building innovative projects.
+            </p>
+            <button style="background-color: rgb(7, 240, 37); color: rgb(8, 8, 8); padding: 10px 20px; font-size: 18px; border-radius: 5px; border: 1px solid rgb(10, 2, 43);">
+            <a href="#contact" class="btn">Contact Me</a>
+            </button>
+            </div>
+            <div>
+            <img src="https://drive.google.com/thumbnail?id=1qR3Q2btvMzPfsMnf5A-eLw5M5OjwmUmL&sz=w1000" alt="Prakhar Singh">
+            </div>
+             
+        </section>
+        <section id="about">
+            <h2 style="font-size: 24px; color: #0a0235;" text-align="center">About Me</h2>
+            <p style="font-size: 20px; line-height: 1.5;">
+         Hello! My name is Prakhar Singh. I am a passionate and motivated student interested in technology and web development. I have knowledge of HTML, CSS, JavaScript and programming. My goal is to become a successful software developer and create useful digital experiences.it for the past few years. I am always eager to learn new technologies and improve my skills. Apart from my technical skills, I am a team player and enjoy collaborating with others. I believe in continuous learning and strive to stay updated with the latest trends in the tech industry. In my free time, I like to work on personal projects, explore new programming languages, and contribute to open-source communities.I like playing cricket and football. I am also interested in reading books and exploring new places. I believe in maintaining a healthy work-life balance and enjoy spending quality time with my family and friends.
+            </p>
+        </section>
+        <section id="education">
+            <h2 style="font-size: 24px; color: #0a0235;" text-align="center"> My Education</h2>
+            <p style="font-size: 20px; line-height: 1.5; color: rgb(237, 237, 241); ">
+                My educational background includes a strong foundation in computer science and engineering principles is as follows:
+            </p>
+            <div id="card-container">
+            <div class="card"> 
+                <h3>10th Standard</h3>
+                <h4>School Name: B.N.P Memorial School</h4>
+                <h4>Year of Completion: 2024</h4>
+                <h4>Percentage: 89%</h4>
+            </div>
+            <div class="card"> 
+                <h3>12th Standard</h3>
+                <h4>School Name: B.N.P Memorial School</h4>
+                <h4>Year of Completion: 2026</h4>
+                <h4>Percentage: 92%</h4>
+            </div>
+            <div class="card"> 
+                <h3>Bachelor of Technology</h3>
+                <h4>University: SAGE University</h4>
+                <h4>Year of Completion: 2030</h4>
+                <h4>CGPA: Running</h4>
+            </div>
+        </section>
+        <section id="skills">
+            <h2 style="font-size: 24px; color: #0a0235;" text-align="center">My Skills</h2>
+            <p style="font-size: 20px; line-height: 1.5; color: white; text-align: center;">
+                I have a diverse set of skills that I have developed through my academic and personal projects. These skills include:
+            </p>
+            <div id="skills-container">
+                <div class="skill">Java</div>
+                <div class="skill">Python</div>
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">C++</div>
+                <div class="skill">Excel</div>
+                <div class="skill">Data Analysis</div>
+                <div class="skill">Machine Learning</div>
+                <div class="skill">Problem Solving</div>
+            </div>
+        </section>
+        <section id="projects">
+            
+            <h2 style="font-size: 24px; color: #0a0235;" text-align="center">My Projects</h2>
+            <p style="font-size: 20px; line-height: 1.5; color: white; align-content: center;"> There are several projects that I have worked on throughout my academic and professional journey. These projects have allowed me to apply my knowledge and skills in real-world scenarios.</p>
+            <div id="projects-container">
+                <div class="project">
+                    <h3>Project 1</h3>
+                    <p style="font-size: 20px; line-height: 1.5; color: rgb(51, 53, 207); font-weight: bold;">
+                    STUDENT MANAGEMENT SYSTEM
+                    </p>
+                    <img class="project-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTixNdVT9oTq0YZlhEUVxIOVRmcJWV5YmSPlPJ6XIoh8w&s=10" alt="Student Management System">
+                    <p style="font-size: 22px; line-height: 1.5;">Features:</p>
+                    <ul style="font-size: 17px; line-height: 1.5; font-weight: bold; color: rgb(249, 252, 251);">
+                        <li> Add, edit and delete tasks.</li>
+                        <li>Mark tasks as completed.</li>
+                        <li>Set deadlines and priorities.</li>
+                        <li>Show task completion percentage.</li>
+                    </ul>
+                    <p style="font-size: 20px; line-height: 1.5;">
+                        Technologies Used: HTML, CSS, JavaScript, and Python.
+                    </p>
+                </div>
+                <div class="project">
+                    <h3>Project 2</h3>
+                    <p style="font-size: 20px; line-height: 1.5; color: rgb(51, 53, 207); font-weight: bold;">
+                        WEATHER FORECASTING APPLICATION
+                    </p>
+                    <img class="project-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzjOlxkk_EanpzvAIS_A5s8Wh_kpe9tjJAuRzM8ODJXw&s=10" alt="Weather Forecasting Application">
+                    <p style="font-size: 22px; line-height: 1.5;">Features:</p>
+                    <ul style="font-size: 17px; line-height: 1.5; font-weight: bold; color: rgb(249, 252, 251);">
+                        <li> Search for weather information by location.</li>
+                        <li>View detailed weather forecasts.</li>
+                        <li>Set up location-based alerts.</li>
+                        <li>Show weather statistics and trends.</li>
+                    </ul>
+                    <p style="font-size: 20px; line-height: 1.5;">
+                        Technologies Used: HTML, CSS, JavaScript, and weather APIs.
+                    </p>
+                        
+                    </p>
+                </div>
+                <div class="project">
+                    <h3>Project 3</h3>
+                    <p style="font-size: 20px; line-height: 1.5; color: rgb(51, 53, 207); font-weight: bold;">
+                        ONLINE  PRODUCT SHOPPING WEBSITE
+                    </p>
+                    <img class="project-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdDM4Y6WCbvg8J41L-4RTLKkElGlcx9SJihqDGJ-_qRQ&s=10" alt="Online Shopping Website">
+                    <p style="font-size: 22px; line-height: 1.5;">Features:</p>
+                    <ul style="font-size: 17px; line-height: 1.5; font-weight: bold; color: rgb(249, 252, 251);">
+                        <li> Browse and search for products.</li>
+                        <li> Add items to the shopping cart.</li>
+                        <li> View shopping cart and update quantities.</li>
+                        <li> Process payments securely.</li>
+                        <li> Track order status.</li>
+                    </ul>
+                    <p style="font-size: 20px; line-height: 1.5;">
+                        Technologies Used: HTML, CSS, JavaScript, and Python.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <h2 style="font-size: 24px; color: #0a0235;" text-align="center">Contact Me</h2>
+            <p style="font-size: 20px; line-height: 1.5; color: white; ">
+                If you would like to get in touch with me, please feel free to reach out via email or connect with me on LinkedIn. I am always open to discussing new opportunities, collaborations, or any questions you may have.
+            </p>
+            <p style="font-size: 20px; line-height: 1.5; color: rgb(8, 1, 1); ">
+                Contact no: +91 9232035340 <br>
+                LOCATION: Rewa, Madhya Pradesh, India
+            </p>
+        
+            <div class="contact-info">
+            <p style="font-size: 20px; line-height: 1.5;">
+                Email: <a href="mailto:prakharsingh1828@gmail.com">prakharsingh1828@gmail.com</a>
+            </p>
+            </div>
+            <div class="contact-info">
+            <p style="font-size: 20px; line-height: 1.5;">
+                LinkedIn: <a href="https://www.linkedin.com/in/prakhar1828/">https://www.linkedin.com/in/prakhar1828/</a>
+            </p>
+            </div>
+            <div class="contact-info">
+            <p style="font-size: 20px; line-height: 1.5;">
+                GitHub: <a href="https://www.github.com/prakhar1828/">https://www.github.com/prakhar1828/</a>
+            </p>
+            </div>
+            
+            
+        </div>
+        </section>
+    </body>
+</html>
